@@ -1,4 +1,4 @@
-# ebay-view-bot
+# Tensorium
 The simplest possible requests bot to boost ebay view count. Simply input desired product link (no cached links plz) and desired view count and voila
 
 ## TODO (will probably never be done though)
@@ -10,7 +10,7 @@ The simplest possible requests bot to boost ebay view count. Simply input desire
 ## Installation
 Click `clone/download`, unzip file 
 
-In terminal: ```git clone https://github.com/washedgram/ebay-view-bot.git```
+In terminal: ```git clone https://github.com/washedgram/Tensorium.git```
 
 ## What do i need to run this?
 Python, Requests
@@ -24,7 +24,7 @@ In CMD / Terminal:
 
 ```
 cd <directory you saved the .zip file>
-cd ebay-view-bot-master
+cd Tensorium-master
 python3 main.py
 ```
 
