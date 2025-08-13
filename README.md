@@ -1,4 +1,4 @@
-# MCU
+# direnv
 The simplest possible requests bot to boost ebay view count. Simply input desired product link (no cached links plz) and desired view count and voila
 
 ## TODO (will probably never be done though)
